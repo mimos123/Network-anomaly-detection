@@ -1,0 +1,94 @@
+{
+  "source": "projet_Cyber_Semesteriel.ipynb",
+  "notebook_sha256": "c7e3ddf23bf39c6ea626b69f6b26907e98984dba2b9aa57d08edea6ab811ab73",
+  "comparison_rows": 1408879,
+  "flag_counts": {
+    "knn": 70444,
+    "autoencoder": 70444,
+    "isolation_forest": 70444,
+    "hybrid": 70444,
+    "lstm": 70444
+  },
+  "pairwise_overlap": [
+    {
+      "first": "knn",
+      "second": "autoencoder",
+      "both_flagged": 9728,
+      "either_flagged": 131160,
+      "agreement": 0.9138094896722856,
+      "jaccard": 0.07416895394937481
+    },
+    {
+      "first": "knn",
+      "second": "isolation_forest",
+      "both_flagged": 18110,
+      "either_flagged": 122778,
+      "agreement": 0.9257083113595986,
+      "jaccard": 0.14750199547150142
+    },
+    {
+      "first": "knn",
+      "second": "hybrid",
+      "both_flagged": 16586,
+      "either_flagged": 124302,
+      "agreement": 0.9235448892346326,
+      "jaccard": 0.1334330903766633
+    },
+    {
+      "first": "knn",
+      "second": "lstm",
+      "both_flagged": 17755,
+      "either_flagged": 123133,
+      "agreement": 0.9252043646047673,
+      "jaccard": 0.14419367675602804
+    },
+    {
+      "first": "autoencoder",
+      "second": "isolation_forest",
+      "both_flagged": 54114,
+      "either_flagged": 86774,
+      "agreement": 0.9768184492777591,
+      "jaccard": 0.6236199783345242
+    },
+    {
+      "first": "autoencoder",
+      "second": "hybrid",
+      "both_flagged": 57415,
+      "either_flagged": 83473,
+      "agreement": 0.9815044443135287,
+      "jaccard": 0.6878272016101015
+    },
+    {
+      "first": "autoencoder",
+      "second": "lstm",
+      "both_flagged": 6622,
+      "either_flagged": 134266,
+      "agreement": 0.9094003104595924,
+      "jaccard": 0.049320006554153695
+    },
+    {
+      "first": "isolation_forest",
+      "second": "hybrid",
+      "both_flagged": 67031,
+      "either_flagged": 73857,
+      "agreement": 0.995155013312002,
+      "jaccard": 0.9075781577914077
+    },
+    {
+      "first": "isolation_forest",
+      "second": "lstm",
+      "both_flagged": 9957,
+      "either_flagged": 130931,
+      "agreement": 0.9141345708183598,
+      "jaccard": 0.07604768924089787
+    },
+    {
+      "first": "hybrid",
+      "second": "lstm",
+      "both_flagged": 9482,
+      "either_flagged": 131406,
+      "agreement": 0.9134602758647123,
+      "jaccard": 0.07215804453373514
+    }
+  ]
+}
