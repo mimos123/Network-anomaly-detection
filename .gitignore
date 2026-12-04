@@ -1,0 +1,32 @@
+# CESNET archives, extracted traffic and experiment outputs
+/data/
+/ip_addresses_sample/
+/times/
+/artifacts/
+*.tar.gz
+*.csv.gz
+*.joblib
+*.pkl
+*.keras
+*.h5
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Local credentials and workstation metadata
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets/
+.DS_Store
+Thumbs.db
+    
